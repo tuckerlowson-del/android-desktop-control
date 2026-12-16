@@ -1,6 +1,6 @@
 import unittest
 
-from src.android_desktop_control import parse_devices, parse_mdns_services, parse_music_volume, validate_endpoint
+from src.control_core import parse_devices, parse_mdns_services, parse_music_volume, validate_endpoint
 
 
 class HelperTests(unittest.TestCase):
