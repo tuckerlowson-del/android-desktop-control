@@ -1,6 +1,6 @@
 # Android Desktop Control
 
-A lightweight Windows desktop helper for devices you own or have permission to control. This repository initially contained only a README; the supplied source ZIP was not available in the workspace, so this isolated branch is a fresh implementation from the written feature request rather than edits to that missing source.
+A lightweight Windows desktop helper for devices you own or have permission to control. The uploaded ZIP contained only `WonderShield.apk`, not source code for this Windows tool, so this isolated branch is a fresh implementation from the written feature request.
 
 ## Included in this branch
 
@@ -9,7 +9,7 @@ A lightweight Windows desktop helper for devices you own or have permission to c
 - Media-volume slider using Android's reported music-stream range where available.
 - Opens the official scrcpy app for live viewing and control.
 - Screen recording with scrcpy `--record` to a file path selected on the PC; video is written on the laptop, not the phone.
-- A GitHub Actions Windows x64 build that tests helper logic, verifies the official scrcpy archive checksum, packages a portable app folder, and uploads a 14-day build artifact. It does not publish a GitHub Release.
+- A GitHub Actions Windows x64 build that tests helper logic, verifies the official scrcpy archive checksum, packages a portable app folder, and uploads a 90-day build artifact. It does not publish a GitHub Release.
 
 ## Important limits and safety
 
@@ -28,4 +28,4 @@ python -m pip install pyinstaller==6.16.0
 pyinstaller --noconfirm --clean --onedir --windowed --name AndroidDesktopControl --add-data "tools;tools" src/android_desktop_control.py
 ```
 
-Download the app from **Actions → Windows EXE → Artifacts** after a successful run. This repository does not yet have a verified device test or a release.
+Download the app from **Actions → Windows EXE → Artifacts** after a successful run. Artifacts are retained for 90 days. The repository still has no verified real-device test or GitHub Release.

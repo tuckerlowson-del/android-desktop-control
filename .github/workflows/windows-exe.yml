@@ -50,4 +50,4 @@ jobs:
           name: AndroidDesktopControl-Windows-x64
           path: dist/AndroidDesktopControl-Windows-x64.zip
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 90
